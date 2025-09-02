@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)file:///C:/Users/mabdurrehman/Desktop/maths_mastery_leaflet.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Mastery - Maths Tuition</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 20px;
+        }
+
+        .leaflet {
+            background: white;
+            width: 210mm;
+            min-height: 297mm;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .left-column, .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .section h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+
+        .section p, .section li {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .section li {
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .section li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .highlight-box h3 {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .price {
+            font-size: 2em;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .limited {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .qualifications {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .qualifications h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .contact {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .contact h3 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .contact p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .footer {
+            background: #34495e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .leaflet {
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="leaflet">
+        <div class="header">
+            <div class="logo">ACADEMIC MASTERY</div>
+            <div class="tagline">Expert Maths Tuition for KS3 &amp; GCSE</div>
+        </div>
+
+        <div class="content">
+            <div class="left-column">
+                <div class="highlight-box">
+                    <h3>LIMITED TIME OFFER</h3>
+                    <div class="price">£10/hour</div>
+                    <div class="limited">First 20 students only</div>
+                    <div class="limited">Regular rate: £15/hour</div>
+                </div>
+
+                <div class="section">
+                    <h3>Why Choose Academic Mastery?</h3>
+                    <ul>
+                        <li>Fully qualified maths teacher with PGCE</li>
+                                                 <li>10+ years teaching experience in secondary &amp; sixth form</li>
+                         <li>Subject matter experts with relevant degrees</li>
+                         <li>Hundreds of successful students across all abilities</li>
+                         <li>Proven track record of GCSE and KS3 improvement</li>
+                         <li>Small group environment for better learning</li>
+                         <li>Personalised attention within group setting</li>
+                         <li>Great learning environment for all types of learners</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h3>Our Teaching Approach</h3>
+                    <ul>
+                        <li>Mastery and fluency focused methodology</li>
+                        <li>Comprehensive progress tracking and feedback</li>
+                        <li>Regular assessments to monitor improvement</li>
+                        <li>Tailored learning plans for individual needs</li>
+                        <li>Structured curriculum with proven results</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="right-column">
+                <div class="section">
+                    <h3>Expert Qualifications</h3>
+                    <div class="qualifications">
+                        <h4>Our Tutors:</h4>
+                                                 <p>• Fully qualified maths teacher with PGCE &amp; BSc Physics<br>
+                         • 10+ years teaching experience in secondary &amp; sixth form<br>
+                         • BSc Economics &amp; Masters in Economics<br>
+                         • Big 4 accountant with 10+ years tutoring experience<br>
+                         • Specialists in GCSE &amp; KS3 maths mastery</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>What We Offer</h3>
+                    <ul>
+                        <li>KS3 Maths (Years 7-9)</li>
+                        <li>GCSE Maths (Foundation &amp; Higher)</li>
+                        <li>Small group sessions (maximum 5 students)</li>
+                        <li>In-person tuition only</li>
+                        <li>Flexible scheduling options</li>
+                        <li>Comprehensive progress reports</li>
+                        <li>Exam technique and confidence building</li>
+                        <li>Structured curriculum with proven results</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h3>Student Success</h3>
+                    <ul>
+                        <li>Improved grades across all ability levels</li>
+                        <li>Enhanced mathematical confidence</li>
+                        <li>Better exam performance</li>
+                        <li>Strong foundation for A-Level studies</li>
+                        <li>Individual attention and support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h3>Ready to Master Maths?</h3>
+            <p>Contact us today to secure your discounted rate</p>
+            <p>Limited spaces available - First 20 students only</p>
+        </div>
+
+        <div class="footer">
+            Academic Mastery - Transforming mathematical understanding through expert tuition
+        </div>
+    </div>
+
+
+</body></html>
